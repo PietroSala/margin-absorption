@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+optuna
+pyyaml
+pmlb
+plotly
+kaleido
