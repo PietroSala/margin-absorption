@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""ICTCS size experiment, self-contained.
+"""Size experiment, self-contained.
 
 For a graded list of PMLB classification datasets (simpler -> harder):
   1. fetch the dataset (cached under data/<name>/),

@@ -1,4 +1,4 @@
-/* ICTCS size experiment driver. Loads a forest, and for each priority pivot
+/* Size experiment driver. Loads a forest, and for each priority pivot
  * builds the reduced WIN/TIE three ways on the SAME absorption accumulator:
  *   full   : collapse on,  drop on   (the method)
  *   nodrop : collapse on,  drop off  (isolates the drop discipline)

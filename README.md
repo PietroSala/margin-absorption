@@ -1,7 +1,7 @@
 # Margin Absorption: reproducibility code
 
 Code for the experiments in *Compiling the Plurality Winner of a Random Forest into
-OBDDs via Margin Absorption* (ICTCS 2026). The native `bench` builds the reduced
+OBDDs via Margin Absorption* (submitted to ICTCS 2026). The native `bench` builds the reduced
 WIN/TIE regions of a random forest on the margin-absorption accumulator, with the
 absorption **collapse** on and off, and reports the peak intermediate OBDD size and the
 size of the compiled WIN. The Python harness fits a parsimonious forest on each PMLB

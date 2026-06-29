@@ -1,5 +1,5 @@
 /* Instrumented, trimmed copy of the phased absorption accumulator
- * (worker/absorb.c) for the ICTCS size experiment. STANDALONE: it does not
+ * (worker/absorb.c) for the size experiment. STANDALONE: it does not
  * touch the app/worker sources; it copies the monolithic whole-space build path
  * only (no tableau, no dddmp, no Redis) and adds two ablation switches plus a
  * per-tree peak-size meter.
